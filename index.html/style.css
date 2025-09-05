@@ -1,0 +1,54 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-image: linear-gradient(#bbbfc7, #005eff);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+}
+
+button {
+    border-radius: 5px;
+    background-color: #005eff;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: black;
+    transition: 0, 3 ease;
+}
+
+input {
+    border-radius: 5px;
+}
+
+.ball {
+    margin-right: 100px;
+    top: 0;
+    position: absolute;
+    border-radius: 50%;
+    width: 100px;
+    height: 100px;
+    background-color: black;
+    z-index: -1;
+    animation: moveBall 2s infinite alternate;
+}
+
+@keyframes moveBall {
+  0%{transform: translateY(0);}
+  100%{transform: translateY(calc(100vh - 100px));}
+}
